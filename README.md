@@ -8,7 +8,6 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
 ![Flask](https://img.shields.io/badge/Flask-Backend-darkgreen)
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB)
-![License](https://img.shields.io/badge/License-MIT-success)
 
 ---
 
@@ -235,13 +234,3 @@ For academic use, please cite the accompanying paper.
 ---
 
 ---
-
-## License
-
-This project is released under the **RealEyes License**.
-
-The repository is publicly available for educational, academic, research, and portfolio evaluation purposes only.
-
-Commercial use, redistribution, and reuse of substantial portions of the source code are prohibited without prior written permission from the authors.
-
-See the `LICENSE` file for full details.
