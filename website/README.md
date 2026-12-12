@@ -47,10 +47,8 @@ move the project to a shorter path and try the installation again.
 Open VS Code and open a new terminal.
 Run:
 git clone https://github.com/noamdahan1/deepfake--RealEyes.git
-Replace `LINK_TO_GITHUB` with the actual GitHub repository link.
-After the project is cloned, enter the main project folder.
-For example:
-cd C:\RealEyes
+After the project is cloned, enter the `website` folder:
+cd deepfake--RealEyes\website
 
 Make sure you can see both folders:
 backend
@@ -59,12 +57,8 @@ frontend
 # Update an Existing Local Project
 If the project already exists on your computer, run:
 git fetch origin
-Switch to the correct branch:
-git switch final-website
-If this command does not work, run:
-git switch -c final-website origin/final-website
 Pull the latest code:
-git pull origin final-website
+git pull origin main
 
 # First-Time Installation
 After the code is ready on your computer, open two terminals:
