@@ -1,2 +1,12 @@
 datasets/
-datasets/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.idea/
+.DS_Store
+website/backend/instance/
+website/backend/uploads/
+.env
+!website/frontend/.env
